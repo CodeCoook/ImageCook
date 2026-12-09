@@ -1,0 +1,40 @@
+{
+  "name": "image-cook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Image Cook \u2014 free, private, in-browser image and PDF tools.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "postinstall": "node scripts/copy-pdf-worker.mjs",
+    "og": "node scripts/generate-og-images.mjs",
+    "brand": "node scripts/generate-brand-assets.mjs"
+  },
+  "dependencies": {
+    "@cantoo/pdf-lib": "^2.11.1",
+    "docx": "^9.16.2",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.86.0",
+    "mammoth": "^1.13.0",
+    "next": "^16.4.6",
+    "pdfjs-dist": "^5.6.205",
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "typescript": "5.9"
+  }
+}
